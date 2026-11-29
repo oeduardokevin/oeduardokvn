@@ -41,6 +41,10 @@ export const i18n = {
     description: 'Eduardo Kevin (oeduardokvn) is a CRM solutions developer from Belo Horizonte, Brazil, building SaaS platforms, business automation and AI agents. Founder of FestCore CRM.',
     nav: { about: 'About', experience: 'Experience', projects: 'Projects', skills: 'Skills', contact: 'Contact' },
     hero: {
+      status: 'Available for new projects',
+      scroll: 'Scroll',
+      chipA: 'Founder · FestCore CRM',
+      chipB: 'AI agents & automation',
       hello: "Hi, I'm",
       role: 'CRM Solutions Developer · AI & Automation',
       lead: 'I build CRM and SaaS platforms, business automations and AI agents that help companies sell more and serve their customers better.',
@@ -85,6 +89,9 @@ export const i18n = {
     },
     projects: {
       title: 'Projects', kicker: 'Portfolio',
+      more: 'Everything else lives on GitHub',
+      moreText: 'Source code, READMEs and commit history of every project.',
+      moreCta: 'Open GitHub',
       intro: 'Products I designed and built end to end, from database and business rules to interface and deployment.',
       code: 'Code', live: 'Live site', featured: 'Featured',
       items: {
@@ -137,6 +144,10 @@ export const i18n = {
     description: 'Eduardo Kevin (oeduardokvn) é desenvolvedor de soluções CRM em Belo Horizonte, criando plataformas SaaS, automação empresarial e agentes de IA. Fundador do FestCore CRM.',
     nav: { about: 'Sobre', experience: 'Experiência', projects: 'Projetos', skills: 'Habilidades', contact: 'Contato' },
     hero: {
+      status: 'Disponível para novos projetos',
+      scroll: 'Role',
+      chipA: 'Fundador · FestCore CRM',
+      chipB: 'Agentes de IA e automação',
       hello: 'Olá, eu sou',
       role: 'Desenvolvedor de Soluções CRM · IA e Automação',
       lead: 'Crio plataformas CRM e SaaS, automações empresariais e agentes de IA que ajudam empresas a vender mais e atender melhor seus clientes.',
@@ -181,6 +192,9 @@ export const i18n = {
     },
     projects: {
       title: 'Projetos', kicker: 'Portfólio',
+      more: 'O resto está no GitHub',
+      moreText: 'Código-fonte, READMEs e histórico de commits de cada projeto.',
+      moreCta: 'Abrir GitHub',
       intro: 'Produtos que idealizei e construí de ponta a ponta, do banco de dados e regras de negócio à interface e ao deploy.',
       code: 'Código', live: 'Site no ar', featured: 'Destaque',
       items: {
@@ -233,6 +247,10 @@ export const i18n = {
     description: 'Eduardo Kevin (oeduardokvn) es desarrollador de soluciones CRM en Belo Horizonte, Brasil, creando plataformas SaaS, automatización empresarial y agentes de IA. Fundador de FestCore CRM.',
     nav: { about: 'Sobre mí', experience: 'Experiencia', projects: 'Proyectos', skills: 'Habilidades', contact: 'Contacto' },
     hero: {
+      status: 'Disponible para nuevos proyectos',
+      scroll: 'Desliza',
+      chipA: 'Fundador · FestCore CRM',
+      chipB: 'Agentes de IA y automatización',
       hello: 'Hola, soy',
       role: 'Desarrollador de Soluciones CRM · IA y Automatización',
       lead: 'Creo plataformas CRM y SaaS, automatizaciones empresariales y agentes de IA que ayudan a las empresas a vender más y atender mejor a sus clientes.',
@@ -277,6 +295,9 @@ export const i18n = {
     },
     projects: {
       title: 'Proyectos', kicker: 'Portafolio',
+      more: 'Todo lo demás está en GitHub',
+      moreText: 'Código fuente, READMEs e historial de commits de cada proyecto.',
+      moreCta: 'Abrir GitHub',
       intro: 'Productos que ideé y construí de principio a fin, desde la base de datos y las reglas de negocio hasta la interfaz y el despliegue.',
       code: 'Código', live: 'Sitio en vivo', featured: 'Destacado',
       items: {

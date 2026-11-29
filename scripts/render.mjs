@@ -8,7 +8,8 @@ const require = createRequire(process.env.PUPPETEER_FROM || import.meta.url);
 const puppeteer = require('puppeteer-core');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const font = (f) => 'data:font/woff2;base64,' + readFileSync('public/fonts/' + f).toString('base64');
-const fontsCss = `@font-face{font-family:Inter;src:url(${font('inter.woff2')}) format('woff2');font-weight:100 900}
+const fontsCss = `@font-face{font-family:Inter;src:url(${font('geist.woff2')}) format('woff2');font-weight:100 900}
+@font-face{font-family:Display;src:url(${font('bricolage.woff2')}) format('woff2');font-weight:200 800}
 @font-face{font-family:Mono;src:url(${font('jetbrains-mono-500.woff2')}) format('woff2');font-weight:500}`;
 
 function cvHtml(t) {
@@ -17,7 +18,7 @@ function cvHtml(t) {
 ${fontsCss}
 @page{size:A4;margin:16mm 17mm 14mm}
 *{box-sizing:border-box}body{margin:0;font-family:Inter,sans-serif;color:#1f2937;font-size:10pt;line-height:1.45}
-h1{font-size:25pt;letter-spacing:-.02em;margin:0;color:#0f172a}
+h1{font-family:Display,Inter;font-size:27pt;letter-spacing:-.03em;margin:0;color:#0f172a}
 .role{font-size:12pt;font-weight:600;color:#0f766e;margin-top:2px}
 .meta{margin-top:8px;color:#475569;font-size:9pt;line-height:1.6}
 .meta a{color:#475569;text-decoration:none}
@@ -54,7 +55,7 @@ body{margin:0;width:1200px;height:630px;overflow:hidden;font-family:Inter;color:
 background-image:radial-gradient(700px 420px at 85% 30%,rgba(45,212,191,.22),transparent 65%),radial-gradient(600px 400px at 0% 0%,rgba(129,140,248,.14),transparent 60%);position:relative}
 .txt{position:absolute;left:80px;top:150px;width:640px}
 .k{font-family:Mono;color:#2dd4bf;font-size:24px}
-h1{font-size:84px;letter-spacing:-.035em;margin:14px 0 0;line-height:1}
+h1{font-family:Display;font-size:92px;font-weight:800;letter-spacing:-.045em;margin:14px 0 0;line-height:.95}
 .r{font-family:Mono;font-size:24px;margin-top:22px;color:#e4e4e7}
 .u{margin-top:40px;font-family:Mono;font-size:22px;color:#a1a1aa}
 img{position:absolute;right:40px;bottom:0;height:560px}
